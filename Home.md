@@ -30,4 +30,5 @@ This plugin includes the latest version of this API.
 
 ## API Usages
 
+- [General (Tutorial)](https://github.com/acrylic-style/NMSAPI/wiki/How-to-use-(General))
 - [NBT Classes](https://github.com/acrylic-style/NMSAPI/wiki/How-to-use-(NBTs))
