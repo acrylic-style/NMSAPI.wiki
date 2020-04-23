@@ -3,7 +3,10 @@ Welcome to the NMSAPI wiki!
 # NMSAPI
 An API for call net.minecraft.server APIs and org.bukkit.craftbukkit APIs without using complicated reflection code (WIP)
 
-## How to use (For developers)
+## How to use
+
+### For developers
+
 Maven:
 ```xml
 <repository>
@@ -19,7 +22,12 @@ Maven:
 </dependency>
 ```
 
-## How to use (For server owners)
+### For server owners
 Grab the [latest version of the TomeitoLib](https://ci.acrylicstyle.xyz/job/TomeitoLib/) and install it.
 
 This plugin includes the latest version of this API.
+
+
+## API Usages
+
+- [NBT Classes](https://github.com/acrylic-style/NMSAPI/wiki/How-to-use-(NBTs))
