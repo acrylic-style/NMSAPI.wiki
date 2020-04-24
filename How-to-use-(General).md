@@ -8,12 +8,12 @@ import java.util.UUID;
 ...
 
 UUID uuid = BaseMojangAPI.getUniqueId("i want to hang myself");
-if (uuid) {
+if (uuid != null) {
     System.out.println("Matches!");
 } else {
     System.out.println("No match");
 }
-// => Prints "Matches!"
+// => Prints "No match!"
 
 // There are more Mojang APIs in the xyz.acrylicstyle.api.MojangAPI
 ```
@@ -27,6 +27,7 @@ import org.bukkit.Bukkit;
 ...
 
 Player player = Bukkit.getPlayer("i want to die");
+if (player == null) return null;
 CraftUtils.getHandle(player); // => Returns instance of CraftPlayer
 ```
 
